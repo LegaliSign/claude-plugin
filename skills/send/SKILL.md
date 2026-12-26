@@ -2,7 +2,6 @@
 name: send
 description: Send a PDF for electronic signature with LegaliSign, or sign it yourself. Use when the user wants to have a contract, quote, NDA or any PDF signed, collect signatures by email, or sign their own document ("faire signer", "envoyer en signature", "signer ce PDF").
 argument-hint: "[file.pdf] [signers]"
-allowed-tools: mcp__plugin_legalisign_legalisign__create_upload_ticket mcp__plugin_legalisign_legalisign__create_envelope_from_upload mcp__plugin_legalisign_legalisign__get_envelope
 ---
 
 # Send a PDF for signature

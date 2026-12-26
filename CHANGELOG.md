@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Skills no longer pre-approve tools: Claude Code asks before the first call.
+
 ## 1.0.2
 
 - README: troubleshooting.

@@ -2,7 +2,6 @@
 name: track
 description: Track and manage documents sent for signature with LegaliSign. Use when the user asks who has signed, what is still pending, wants to remind a signer, fix a wrong email address, check the audit trail, or cancel or delete a document ("où en est la signature", "relancer un signataire").
 argument-hint: "[document or signer]"
-allowed-tools: mcp__plugin_legalisign_legalisign__list_envelopes mcp__plugin_legalisign_legalisign__get_envelope mcp__plugin_legalisign_legalisign__get_audit_trail
 ---
 
 # Track signatures
