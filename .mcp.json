@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "legalisign": {
+      "type": "http",
+      "url": "https://app.legalisign.com/api/mcp",
+      "oauth": {
+        "clientId": "legalisign-claude-code"
+      }
+    }
+  }
+}

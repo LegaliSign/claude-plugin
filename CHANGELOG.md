@@ -1,0 +1,9 @@
+# Changelog
+
+## 1.0.0
+
+First public version.
+
+- `send`: upload a PDF, place the signatures, choose the language of the emails, send, or sign the document yourself.
+- `track`: progress, reminders, corrected addresses, cancellation, deletion and signed files.
+- Works in Claude Code, claude.ai, Claude Desktop and Cowork.

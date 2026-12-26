@@ -1,0 +1,13 @@
+{
+  "name": "legalisign",
+  "description": "Plugins published by LegaliSign.",
+  "owner": { "name": "LegaliSign", "url": "https://www.legalisign.com" },
+  "plugins": [
+    {
+      "name": "legalisign",
+      "source": "./",
+      "description": "Send PDFs for electronic signature and track them with LegaliSign.",
+      "category": "productivity"
+    }
+  ]
+}
