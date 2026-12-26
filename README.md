@@ -50,6 +50,13 @@ To remove access, disconnect LegaliSign in Claude: `/mcp` in Claude Code, Connec
 - LegaliSign provides simple electronic signatures. Whether one is enough depends on the document and the country.
 - Nobody can sign for someone else: each signer uses the link received by email.
 
+## Troubleshooting
+
+- **Claude does not see LegaliSign, or answers that you are not connected**: connect your account again, with `/mcp` in Claude Code or under Connectors in the Claude apps.
+- **Claude cannot upload the PDF**: your Claude network settings block `app.legalisign.com`. Drop the PDF on your [dashboard](https://app.legalisign.com/dashboard) and ask Claude to go on with that draft.
+- **The file is refused**: it must be a PDF of 25 MB at most, without a password.
+- **A signer did not get the email**: ask Claude to check the address and to send the invitation again.
+
 ## Support
 
 Write to [support@legalisign.com](mailto:support@legalisign.com).
