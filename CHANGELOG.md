@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Manifest: links to the documentation, support and terms, and more keywords.
+
 ## 1.0.3
 
 - Skills no longer pre-approve tools: Claude Code asks before the first call.

@@ -1,12 +1,15 @@
 {
   "name": "legalisign",
   "displayName": "LegaliSign",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Send PDFs for electronic signature and track them with LegaliSign.",
   "author": { "name": "LegaliSign", "url": "https://www.legalisign.com" },
   "homepage": "https://www.legalisign.com",
+  "documentationUrl": "https://github.com/LegaliSign/claude-plugin#readme",
+  "supportUrl": "https://www.legalisign.com/en/contact",
   "privacyPolicyUrl": "https://www.legalisign.com/en/privacy",
+  "termsOfServiceUrl": "https://www.legalisign.com/en/terms",
   "repository": "https://github.com/LegaliSign/claude-plugin",
   "license": "MIT",
-  "keywords": ["e-signature", "signature", "pdf", "eidas", "contracts"]
+  "keywords": ["e-signature", "electronic-signature", "sign-pdf", "signature", "pdf", "contracts", "nda", "eidas"]
 }
