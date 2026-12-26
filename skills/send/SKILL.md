@@ -8,7 +8,7 @@ argument-hint: "[file.pdf] [signers]"
 
 Reply in the user's language. LegaliSign tools return their messages in French: translate them if needed.
 
-If the LegaliSign tools are missing or answer 401, ask the user to connect their account, then stop. In Claude Code: run `/mcp`, choose the `legalisign` server and authenticate. In the Claude apps: connect LegaliSign under Connectors.
+If the LegaliSign tools are missing or answer 401, ask the user to connect their account, then stop. In Claude Code: open `/mcp`, choose the `legalisign` server and authenticate. In the Claude apps: connect LegaliSign under Connectors.
 
 ## 1. Gather
 
@@ -22,16 +22,10 @@ If the user is the only signer, follow "Sign it yourself" below.
 ## 2. Upload
 
 1. Call `create_upload_ticket`. The URL works once and expires after 10 minutes.
-2. Check that `uploadUrl` starts with `https://app.legalisign.com/`, then post the file. Never read or paste its bytes into the conversation:
-
-   ```bash
-   curl -sS -X POST "$UPLOAD_URL" -F 'file=@"/absolute/path/contract.pdf";type=application/pdf'
-   ```
-
-   Keep `type=application/pdf`: any other type is refused.
+2. Check that `uploadUrl` starts with `https://app.legalisign.com/`, then send the file to it straight from the disk: one POST of multipart form data, with the PDF in the `file` field and `application/pdf` as its content type. Any other type is refused. Never read or paste its bytes into the conversation.
 3. Keep `envelopeId` and `documentId` from the response. If the server refuses the file, fix the cause and get a new ticket: a used one cannot be replayed.
 
-If you cannot run commands, or the network blocks `app.legalisign.com` (common in the Claude apps), do not retry and do not look for a way around. Instead:
+If you cannot send the file yourself, or the network blocks `app.legalisign.com` (common in the Claude apps), do not retry and do not look for a way around. Instead:
 
 1. Ask the user to drop the PDF on `https://app.legalisign.com/dashboard`, signed in with the same account, and to come back without filling anything in.
 2. Call `list_envelopes` with `status: "draft"`. Take the draft whose title matches the file and confirm it with the user.

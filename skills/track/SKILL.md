@@ -8,7 +8,7 @@ argument-hint: "[document or signer]"
 
 Reply in the user's language. LegaliSign tools return their messages in French: translate them if needed.
 
-If the LegaliSign tools are missing or answer 401, ask the user to connect their account, then stop. In Claude Code: run `/mcp`, choose the `legalisign` server and authenticate. In the Claude apps: connect LegaliSign under Connectors.
+If the LegaliSign tools are missing or answer 401, ask the user to connect their account, then stop. In Claude Code: open `/mcp`, choose the `legalisign` server and authenticate. In the Claude apps: connect LegaliSign under Connectors.
 
 ## Find the document
 

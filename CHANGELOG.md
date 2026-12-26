@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- The upload and the first steps are described in plain words.
+
 ## 1.0.4
 
 - Manifest: links to the documentation, support and terms, and more keywords.

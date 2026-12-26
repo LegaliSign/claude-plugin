@@ -18,14 +18,7 @@ The plugin has no code of its own. It contains these two skills and the address 
 ## Get started
 
 1. Create a free account on [app.legalisign.com](https://app.legalisign.com).
-2. Install the plugin. In Claude Code:
-
-   ```bash
-   claude plugin marketplace add LegaliSign/claude-plugin
-   claude plugin install legalisign@legalisign
-   ```
-
-3. Connect your account. In Claude Code, run `/mcp`, choose `legalisign` and authenticate. In the Claude apps, connect LegaliSign under Connectors. The permissions are shown before any access.
+2. Connect your account. In Claude Code, open `/mcp`, choose `legalisign` and authenticate. In the Claude apps, connect LegaliSign under Connectors. The permissions are shown before any access.
 
 ## Where it works
 
@@ -37,7 +30,7 @@ The plugin has no code of its own. It contains these two skills and the address 
 ## Data and permissions
 
 - Sign-in uses OAuth with PKCE. The plugin contains no secret and reads none from your computer.
-- The skill uploads your PDF with `curl`, to `app.legalisign.com` only and through a single-use link. Claude also reads the document if you attach it to the conversation or ask about its content.
+- Claude sends your PDF from your computer to `app.legalisign.com` only, through a single-use link. Claude also reads the document if you attach it to the conversation or ask about its content.
 - Claude reads what the tools return: titles, names and email addresses of signers, statuses and dates.
 - Claude asks for your agreement before it sends, reminds, corrects an address, cancels, deletes or signs.
 - LegaliSign stores the documents in the European Union. See the [privacy policy](https://www.legalisign.com/en/privacy).
