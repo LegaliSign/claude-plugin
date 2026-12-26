@@ -1,6 +1,6 @@
 # LegaliSign for Claude
 
-Send a PDF for electronic signature and follow it up from a conversation with Claude. LegaliSign is a free electronic signature service, and signers do not need an account.
+Send a PDF for electronic signature and follow it up from a conversation with Claude. LegaliSign is an electronic signature service with a free plan, and signers do not need an account.
 
 > "Send contract.pdf to Alice Martin, alice@example.com, for signature."
 >

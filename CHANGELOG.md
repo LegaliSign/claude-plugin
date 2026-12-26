@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- README: LegaliSign has a free plan.
+
 ## 1.0.0
 
 First public version.
