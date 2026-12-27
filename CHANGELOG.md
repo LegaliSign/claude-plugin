@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Claude can send PDFs up to 25 MB.
+
 ## 1.0.6
 
 - The size limit given for a PDF is now the real one: 4 MB from Claude, 25 MB on the website.

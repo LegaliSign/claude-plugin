@@ -39,7 +39,7 @@ To remove access, disconnect LegaliSign in Claude: `/mcp` in Claude Code, Connec
 
 ## Limits
 
-- PDF only, 4 MB per file, 20 signers per document, 30 documents sent per account and per 24 hours.
+- PDF only, 25 MB per file, 20 signers per document, 30 documents sent per account and per 24 hours.
 - LegaliSign provides simple electronic signatures. Whether one is enough depends on the document and the country.
 - Nobody can sign for someone else: each signer uses the link received by email.
 
@@ -47,7 +47,7 @@ To remove access, disconnect LegaliSign in Claude: `/mcp` in Claude Code, Connec
 
 - **Claude does not see LegaliSign, or answers that you are not connected**: connect your account again, with `/mcp` in Claude Code or under Connectors in the Claude apps.
 - **Claude cannot upload the PDF**: your Claude network settings block `app.legalisign.com`. Drop the PDF on your [dashboard](https://app.legalisign.com/dashboard) and ask Claude to go on with that draft.
-- **The file is refused**: it must be a PDF of 4 MB at most, without a password. For a larger one, up to 25 MB, drop it on your [dashboard](https://app.legalisign.com/dashboard) and ask Claude to go on with that draft.
+- **The file is refused**: it must be a PDF of 25 MB at most, without a password.
 - **A signer did not get the email**: ask Claude to check the address and to send the invitation again.
 
 ## Support

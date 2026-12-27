@@ -1,7 +1,7 @@
 {
   "name": "legalisign",
   "displayName": "LegaliSign",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Send PDFs for electronic signature and track them with LegaliSign.",
   "author": { "name": "LegaliSign", "url": "https://www.legalisign.com" },
   "homepage": "https://www.legalisign.com",

@@ -12,7 +12,7 @@ If the LegaliSign tools are missing or answer 401, ask the user to connect their
 
 ## 1. Gather
 
-- The PDF: a file on the computer or attached to the conversation, 4 MB at most. Convert any other format to PDF first, or ask for one.
+- The PDF: a file on the computer or attached to the conversation, 25 MB at most. Convert any other format to PDF first, or ask for one.
 - Each signer's full name and email address, 20 at most. Never guess an address: ask.
 - Optional: title, invitation subject and message, link validity (1 to 30 days, 7 by default).
 - The language of the emails to signers: `fr`, `en`, `es`, `de` or `it`. Pass it as `emailLocale` to `configure_envelope`. Suggest the signers' likely language and let the user decide.
@@ -22,8 +22,14 @@ If the user is the only signer, follow "Sign it yourself" below.
 ## 2. Upload
 
 1. Call `create_upload_ticket`. The URL works once and expires after 10 minutes.
-2. Check that `uploadUrl` starts with `https://app.legalisign.com/`, then send the file to it straight from the disk: one POST of multipart form data, with the PDF in the `file` field and `application/pdf` as its content type. Any other type is refused. Never read or paste its bytes into the conversation.
+2. Check that `uploadUrl` starts with `https://app.legalisign.com/`, then send the file to it straight from the disk: one POST of multipart form data, with the PDF in the `file` field and `application/pdf` as its content type. Any other type is refused. Never read or paste its bytes into the conversation. Over 4 MB, use the three requests below instead.
 3. Keep `envelopeId` and `documentId` from the response. If the server refuses the file, fix the cause and get a new ticket: a used one cannot be replayed.
+
+A PDF over 4 MB does not fit in one request:
+
+1. Send the size of the file in bytes to the ticket's `uploadUrl`, as JSON: `{"size": 12582912}`. The answer has an `uploadId` and a second `uploadUrl`, on the storage of LegaliSign (its host ends in `.r2.cloudflarestorage.com`).
+2. `PUT` the file to that second address, straight from the disk and unchanged, without any credentials.
+3. Send `{"uploadId": "...", "filename": "contract.pdf"}` to the ticket's `uploadUrl`, as JSON. The answer has `envelopeId` and `documentId`.
 
 If you cannot send the file yourself, or the network blocks `app.legalisign.com` (common in the Claude apps), do not retry and do not look for a way around. Instead:
 
