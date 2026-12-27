@@ -12,7 +12,7 @@ If the LegaliSign tools are missing or answer 401, ask the user to connect their
 
 ## 1. Gather
 
-- The PDF: a file on the computer or attached to the conversation, 25 MB at most. Convert any other format to PDF first, or ask for one.
+- The PDF: a file on the computer or attached to the conversation, 4 MB at most. Convert any other format to PDF first, or ask for one.
 - Each signer's full name and email address, 20 at most. Never guess an address: ask.
 - Optional: title, invitation subject and message, link validity (1 to 30 days, 7 by default).
 - The language of the emails to signers: `fr`, `en`, `es`, `de` or `it`. Pass it as `emailLocale` to `configure_envelope`. Suggest the signers' likely language and let the user decide.

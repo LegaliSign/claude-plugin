@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6
+
+- The size limit given for a PDF is now the real one: 4 MB from Claude, 25 MB on the website.
+
 ## 1.0.5
 
 - The upload and the first steps are described in plain words.
